@@ -1,0 +1,55 @@
+:root {
+  --ana-renk: #3498db;
+  --koyu-renk: #2c3e50;
+  --acik-renk: #ecf0f1;
+  --vurgu-renk: #e67e22;
+  --yazi-rengi: #333;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--acik-renk);
+  color: var(--yazi-rengi);
+  margin: 0;
+  padding: 20px;
+}
+
+h1,
+h2 {
+  text-align: center;
+  color: var(--koyu-renk);
+}
+
+.hizmet-konteynir {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.hizmet-kutusu {
+  background-color: white;
+  border: 2px solid var(--ana-renk);
+  border-radius: 15px;
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.hizmet-kutusu:nth-child(even) {
+  background-color: var(--ana-renk);
+  color: white;
+}
+
+.hizmet-kutusu > h4 {
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.hizmet-kutusu:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  border-color: var(--vurgu-renk);
+}
